@@ -1133,3 +1133,24 @@ section[id] { scroll-margin-top: 60px; }
 
 /* Who this is for: the two "Maybe you're…" paragraphs as body text, "Maybe you're both" stays large */
 .who-maybe { font-size: 18px; line-height: 1.6; color: var(--carbon); }
+
+/* Why it keeps happening v2: heading + intro + callout left, four overheard lines right */
+.why-band__grid { align-items: stretch; }
+.why-band__head { max-width: 460px; gap: 24px; }
+.why-band__intro { color: var(--cotton); font-size: 18px; line-height: 1.6; }
+.why-band__head .why-band__callout { margin-top: auto; padding-top: clamp(40px, 6vw, 88px); font-size: clamp(22px, 2vw, 26px); }
+.why-rules { display: block; margin: 0; border-top: 1px dashed rgba(192, 197, 154, .45); }
+.why-rule { display: block; min-height: 0; padding: 20px 0; border: 0; border-bottom: 1px dashed rgba(192, 197, 154, .45); border-radius: 0; background: none; }
+.why-rule .why-rule__quote { font-family: var(--font-display); font-size: clamp(20px, 1.7vw, 23px); line-height: 1.3; color: var(--cotton); }
+.why-rule .why-rule__note { margin-top: 6px; font-size: 16px; line-height: 1.55; color: var(--urban-olive); }
+@media screen and (max-width: 900px) {
+  .why-band__head { max-width: none; }
+  .why-band__head .why-band__callout { padding-top: 16px; }
+}
+.why-band__lines { right: -440px; top: -430px; }
+@media screen and (max-width: 900px) {
+  .why-band__head { display: contents; }
+  .why-band__head .heading { margin-bottom: -8px; }
+  .why-rules { order: 2; }
+  .why-band__head .why-band__callout { order: 3; padding-top: 8px; }
+}

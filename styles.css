@@ -1130,3 +1130,6 @@ section[id] { scroll-margin-top: 60px; }
 @media screen and (max-width: 991px) {
   .offer-card { grid-row: auto; grid-template-rows: none; }
 }
+
+/* Who this is for: the two "Maybe you're…" paragraphs as body text, "Maybe you're both" stays large */
+.who-maybe { font-size: 18px; line-height: 1.6; color: var(--carbon); }

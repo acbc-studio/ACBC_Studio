@@ -1,0 +1,208 @@
+/* =============================================================
+   ACBC Studio — Wayfinding Partnership (v1 build, Dec 2026)
+   Builds on styles.css, offering.css (links, hub laptop, FAQ),
+   work.css (hero, two-column grid, doors), unlearning.css (note,
+   closing, 2 × 2 items) and sensemaking.css (note portrait,
+   principles, won't-fix links). Prefix: wf-
+   Brand adaptations of the mockup: Regular weights only, no italic
+   serif, and cotton (not butter) text on forest.
+   ============================================================= */
+
+.wf-olive { color: var(--urban-olive); }
+.wf-small { font-size: 15px; line-height: 23px; }
+
+/* ---------- 1. Hero ---------- */
+.wf-hero__photo { object-position: 50% 60%; }
+.wf-hero__lines {
+  position: absolute; left: 50%; top: 50%; width: 640px; max-width: 90%;
+  transform: translate(-50%, -50%); opacity: .75; pointer-events: none;
+}
+
+/* ---------- 2 & 7. Two labelled columns on one shared grid, so the rows line up ---------- */
+.wf-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 56px; }
+.wf-pair__col { display: grid; grid-row: span 3; grid-template-rows: subgrid; row-gap: 16px; align-content: start; }
+.wf-pair__label { padding-bottom: 14px; border-bottom: 1px solid var(--carbon); font-size: 12px; }
+.wf-pair__col .un-item__title { margin-top: 8px; font-size: 25px; line-height: 32px; }
+
+/* ---------- 3. Why it keeps happening ---------- */
+.wf-why__title { font-size: 38px; line-height: 48px; color: var(--forest-green); }
+.wf-why__text { max-width: 600px; }
+.wf-grant { display: flex; gap: 6px; margin: 8px 0; }
+.wf-grant__seg { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.wf-grant__seg--side { flex: 3; }
+.wf-grant__seg--funded { flex: 4; }
+.wf-grant__label { font-size: 11px; line-height: 14px; }
+.wf-grant__bar { display: flex; align-items: center; height: 8px; }
+.wf-grant__seg--side .wf-grant__bar::before { content: ""; width: 100%; border-top: 2px dashed rgb(26 48 49 / .55); }
+.wf-grant__seg--funded .wf-grant__bar { border-radius: 4px; background-color: var(--forest-green); }
+.wf-grant__cap { font-size: 14px; line-height: 20px; font-style: italic; }
+
+/* ---------- 4. Note ---------- */
+.wf-note .un-note__bg { object-position: 50% 60%; }
+.wf-note .un-note__box { grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); border: 1px solid rgb(254 249 242 / .9); background-color: rgb(254 249 242 / .68); }
+.wf-note .un-note__quote p { font-style: normal; font-size: 25px; line-height: 34px; }
+.wf-note .un-note__right { font-size: 17px; line-height: 28px; }
+.wf-note .un-note__right strong, .wf-outcomes strong, .wf-why__text strong { font-weight: 700; -webkit-text-stroke: .3px currentColor; }
+.wf-note__pill {
+  padding: calc(4px + var(--pill-nudge, 0px)) 12px calc(3px - var(--pill-nudge, 0px));
+  border: 1px solid rgb(26 48 49 / .25); border-radius: 999px; background-color: var(--cotton);
+  font-size: 11px; line-height: 16px;
+}
+.wf-note__link { font-style: italic; }
+
+/* ---------- 5. In their words ---------- */
+.wf-quote__inner { display: flex; flex-direction: column; align-items: center; gap: 20px; max-width: calc(860px + var(--gutter) * 2); margin: 0 auto; text-align: center; }
+.wf-quote__text { margin: 0; }
+.wf-quote__text p { font-family: var(--font-display); font-size: 26px; line-height: 38px; }
+.wf-quote__cite { font-size: 12px; }
+
+/* ---------- 8. How it works: the six-month strip ---------- */
+.wf-strip { display: flex; align-items: stretch; gap: 32px; margin: 0; padding: 0; list-style: none; }
+.wf-strip__piece { position: relative; display: flex; flex-direction: column; gap: 8px; padding: 18px 20px; border-radius: 14px; }
+.wf-strip__piece + .wf-strip__piece::before {
+  content: ""; position: absolute; left: -20px; top: 50%; width: 8px; height: 8px;
+  border-top: 1.5px solid var(--carbon); border-right: 1.5px solid var(--carbon);
+  transform: translateY(-50%) rotate(45deg);
+}
+.wf-strip__piece--end { flex: 2; border: 1px dashed var(--carbon); background-color: var(--stone); }
+.wf-strip__piece--q { flex: 3; border: 1px solid var(--carbon); background-color: var(--cotton); }
+.wf-strip__label { font-size: 11px; line-height: 14px; }
+.wf-strip__title { font-family: var(--font-display); font-size: 21px; line-height: 27px; }
+.wf-strip__text { font-size: 14px; line-height: 21px; }
+.wf-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.wf-chip {
+  padding: calc(3px + var(--pill-nudge, 0px)) 10px calc(2px - var(--pill-nudge, 0px));
+  border: 1px dashed rgb(26 48 49 / .5); border-radius: 999px;
+  font-family: var(--font-label); font-size: 13px; line-height: 18px;
+}
+.wf-chip.is-on { border: 1px solid var(--forest-green); background-color: var(--forest-green); color: var(--cotton); }
+.wf-strip__caption { margin-top: 14px !important; font-size: 15px; line-height: 22px; }
+
+/* ---------- 8. The four focus areas: equal while closed, only the opened card grows ---------- */
+.wf-areas__label { margin: clamp(48px, 6vw, 64px) 0 16px !important; font-size: 12px; }
+.wf-areas { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 20px; }
+.wf-area { display: grid; grid-row: span 2; grid-template-rows: subgrid; margin-bottom: 20px; }
+.wf-area__top {
+  display: flex; flex-direction: column; gap: 20px; padding: 28px 30px 4px;
+  border: 1px solid var(--beige); border-bottom: 0; border-radius: var(--radius) var(--radius) 0 0; background-color: var(--cotton);
+}
+.wf-area__head { display: flex; align-items: flex-start; gap: 16px; }
+.wf-area__head img { flex: none; width: 48px; height: 48px; }
+.wf-area__name { font-size: 28px; line-height: 34px; }
+.wf-area__q { font-size: 16px; line-height: 24px; font-style: italic; }
+.wf-area__changes { display: flex; flex-direction: column; gap: 8px; padding-top: 18px; border-top: 1px solid var(--beige); }
+.wf-area__changes .label, .wf-area__more .label { font-size: 12px; color: var(--forest-green); }
+.wf-area__line { font-family: var(--font-display); font-size: 21px; line-height: 30px; }
+.wf-area__fold {
+  align-self: start; padding: 0 30px;
+  border: 1px solid var(--beige); border-top: 0; border-radius: 0 0 var(--radius) var(--radius); background-color: var(--cotton);
+}
+.wf-area__fold summary {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  margin-top: 20px; padding: 16px 0 20px; border-top: 1px solid var(--beige);
+  cursor: pointer; list-style: none; font-family: var(--font-label); font-size: 16px;
+}
+.wf-area__fold summary::-webkit-details-marker { display: none; }
+.wf-area__fold summary::marker { content: ""; }
+.wf-area__fold summary:focus-visible { outline: 2px solid var(--carbon); outline-offset: 4px; border-radius: 4px; }
+.wf-area__fold .faq__icon { width: 36px; height: 36px; }
+.wf-area__fold .faq__icon svg { width: 12px; height: 8px; transition: transform .25s ease; }
+.wf-area__fold summary:hover .faq__icon { background-color: var(--urban-olive); }
+.wf-area__fold[open] .faq__icon svg { transform: rotate(180deg); }
+.wf-area__more { display: flex; flex-direction: column; gap: 10px; padding-bottom: 28px; font-size: 16px; line-height: 26px; }
+.wf-area__get { display: flex; flex-direction: column; gap: 6px; margin-top: 8px; padding: 16px 18px; border-radius: 12px; background-color: var(--stone); }
+
+/* ---------- 9. What's included ---------- */
+.wf-included__left { gap: 16px; }
+.wf-included__title { font-size: 30px; line-height: 38px; }
+.wf-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 32px; margin: 0; padding: 0; list-style: none; border-bottom: 1px solid rgb(26 48 49 / .3); }
+.wf-list li { display: flex; flex-direction: column; gap: 6px; padding: 18px 0 22px; border-top: 1px solid rgb(26 48 49 / .3); font-size: 16px; line-height: 26px; }
+.wf-list__title { font-family: var(--font-display); font-size: 21px; line-height: 28px; }
+.wf-outcomes { margin-top: 24px !important; font-size: 17px; line-height: 28px; }
+
+/* ---------- 10. In practice: six months, rows lined up with subgrid ---------- */
+.wf-goal { margin-bottom: clamp(40px, 5vw, 56px); align-items: baseline; }
+.wf-goal__label { font-size: 12px; color: var(--forest-green); }
+.wf-goal__line { font-family: var(--font-display); font-size: 26px; line-height: 36px; color: var(--forest-green); }
+.wf-months { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); column-gap: 20px; }
+.wf-q {
+  grid-row: 1; grid-column: span 3; display: flex; align-items: center; gap: 12px;
+  margin-bottom: 18px; padding-bottom: 14px; border-bottom: 2px solid var(--carbon);
+}
+.wf-q img { flex: none; width: 36px; height: 36px; }
+.wf-q__title { font-size: 24px; line-height: 30px; }
+.wf-q__range { font-size: 11px; line-height: 14px; }
+.wf-month {
+  grid-row: 2 / span 4; display: grid; grid-template-rows: subgrid; row-gap: 10px; align-content: start;
+  padding-top: 14px; border-top: 1px solid rgb(26 48 49 / .3);
+}
+.wf-month__name { font-size: 11px; line-height: 14px; }
+.wf-month__do { min-height: 92px; font-size: 15px; line-height: 23px; }
+.wf-month__moves-label { padding-top: 12px; border-top: 1px dashed rgb(26 48 49 / .4); font-size: 11px; line-height: 14px; color: var(--forest-green); }
+.wf-month__moves { min-height: 75px; font-family: var(--font-display); font-size: 18px; line-height: 25px; color: var(--forest-green); }
+@supports (grid-template-rows: subgrid) {
+  .wf-month__do, .wf-month__moves { min-height: 0; }
+}
+
+/* ---------- 11. What it costs ---------- */
+.wf-cost { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px clamp(48px, 7vw, 96px); align-items: center; }
+.wf-cost__left { gap: 18px; font-size: 17px; line-height: 27px; }
+.wf-cost__left > div { padding-top: 6px; }
+.wf-cost__price { font-size: 20px; }
+.wf-cost__price span { font-family: var(--font-display); font-size: 64px; line-height: 70px; }
+.wf-cost__note { font-size: 14px; line-height: 21px; color: rgb(254 249 242 / .8); }
+.wf-cost__right { gap: 22px; padding-left: clamp(40px, 5vw, 64px); border-left: 1px solid rgb(191 196 153 / .45); }
+.wf-cost__dots { display: flex; gap: 10px; }
+.wf-cost__dots span { width: 24px; height: 24px; border: 1.5px solid var(--urban-olive); border-radius: 50%; background-color: var(--urban-olive); }
+.wf-cost__line { font-family: var(--font-display); font-size: 34px; line-height: 42px; color: var(--cotton); }
+
+/* ---------- 12. What you keep ---------- */
+.wf-hub { max-width: calc(1312px + var(--gutter) * 2); }
+.wf-hub__title { font-size: 38px; line-height: 41px; }
+.wf-hub__body { font-size: 16px; line-height: 26px; }
+
+/* ---------- 13. What it won't fix ---------- */
+.wf-wont__text { gap: 28px; max-width: 640px; }
+.wf-wont__line { font-family: var(--font-display); font-size: 28px; line-height: 38px; color: var(--cotton); }
+.wf-wont__fit { margin-top: 80px; padding-top: 40px; border-top: 1px solid rgb(254 249 242 / .35); }
+.wf-wont__label { font-size: 24px; line-height: 32px; color: var(--urban-olive); }
+.wf-wont__list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 32px; margin: 0; padding: 0; list-style: none; font-size: 16px; line-height: 25px; }
+.wf-wont__list li { padding: 14px 0 18px; border-top: 1px solid rgb(254 249 242 / .22); }
+
+/* ---------- 15. Closing ---------- */
+.wf-closing__bg { object-position: 50% 40%; }
+.wf-closing__lines { position: absolute; left: -200px; bottom: -180px; width: 620px; max-width: none; opacity: .4; pointer-events: none; }
+.wf-closing .un-closing__box { border: 1px solid rgb(254 249 242 / .9); background-color: rgb(254 249 242 / .58); }
+.wf-closing__text { max-width: 660px; }
+.wf-closing__ask { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; padding-top: 4px; }
+.wf-closing__ask .un-closing__small { font-size: 15px; line-height: 23px; }
+
+/* ---------- below 900px ---------- */
+@media screen and (max-width: 900px) {
+  .wf-pair, .wf-areas, .wf-list, .wf-cost, .wf-wont__list { grid-template-columns: 1fr; }
+  .wf-pair { row-gap: 48px; }
+  .wf-pair__col, .wf-area { grid-row: auto; grid-template-rows: none; }
+  .wf-area .wf-area__fold { align-self: stretch; }
+  .wf-note .un-note__box { grid-template-columns: 1fr; }
+  .wf-why__title { font-size: 30px; line-height: 38px; }
+  .wf-strip { flex-direction: column; gap: 28px; }
+  .wf-strip__piece + .wf-strip__piece::before { left: 50%; top: -18px; transform: translateX(-50%) rotate(135deg); }
+  .wf-months { grid-template-columns: 1fr; }
+  .wf-q { grid-row: auto; grid-column: auto; margin-top: 24px; }
+  .wf-q:first-child { margin-top: 0; }
+  .wf-month { grid-row: auto; grid-template-rows: none; display: flex; flex-direction: column; padding-bottom: 18px; }
+  .wf-month__do, .wf-month__moves { min-height: 0; }
+  .wf-cost__right { padding: 32px 0 0; border-left: 0; border-top: 1px solid rgb(191 196 153 / .45); }
+  .wf-cost__line { font-size: 28px; line-height: 36px; }
+  .wf-cost__price span { font-size: 52px; line-height: 58px; }
+  .wf-hub__title { font-size: 30px; line-height: 38px; }
+  .wf-quote__text p { font-size: 22px; line-height: 32px; }
+  .wf-goal__line { font-size: 22px; line-height: 31px; }
+  .wf-wont__fit { margin-top: 56px; }
+  .wf-closing__lines { display: none; }
+  .wf-area__top { padding: 24px 22px 4px; }
+  .wf-area__fold { padding: 0 22px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .wf-area__fold .faq__icon, .wf-area__fold .faq__icon svg { transition: none; }
+}

@@ -195,3 +195,6 @@
 @media (prefers-reduced-motion: reduce) {
   .un-fold__icon, .un-fold__icon svg { transition: none; }
 }
+
+/* lineage paragraph, folded in under "Experts decide." */
+.un-experts__lineage { margin-top: 12px !important; max-width: 600px; }

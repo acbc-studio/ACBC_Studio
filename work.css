@@ -108,7 +108,7 @@
 .wm-why__photo { width: 100%; max-width: 340px; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--radius); }
 .wm-why__lead { font-family: var(--font-display); font-size: 26px; line-height: 38px; }
 .wm-why__details {
-  display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 3fr); gap: 24px 32px;
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px 32px;
   padding-top: 20px; border-top: 1px solid rgb(26 48 49 / .3);
   font-size: 16px; line-height: 26px;
 }

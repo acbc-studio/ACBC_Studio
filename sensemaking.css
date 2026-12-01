@@ -86,7 +86,7 @@
 .sm-cta p { font-family: var(--font-display); font-size: 22px; line-height: 30px; }
 
 /* ---------- 7. In practice: heading and story bottom-aligned ---------- */
-.sm-practice { align-items: end; }
+.sm-practice { align-items: start; }
 .sm-practice__step { display: flex; flex-direction: column; gap: 10px; padding-top: 18px; border-top: 1px solid rgb(26 48 49 / .25); }
 .sm-practice__tagline { font-style: italic; }
 .sm-practice__tagline .op-tag { margin-right: 8px; font-style: normal; vertical-align: 2px; }

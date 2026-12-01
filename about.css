@@ -59,6 +59,7 @@
   line-height: 1.08;
 }
 /* the illustration sits behind the headshot and shows beside its lower-left corner */
+.about-dedication { font-style: italic; font-size: 1.15em; line-height: 1.5; }
 .about-hero__media { position: relative; isolation: isolate; }
 .about-hero__orbit {
   position: absolute;

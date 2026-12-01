@@ -7,7 +7,7 @@
       }
 
       .cls-2 {
-        fill: #fefdc9;
+        fill: none; stroke: #fef9f2; stroke-width: 3.59px;
       }
     </style>
   </defs>

@@ -197,3 +197,6 @@
 /* Closing box: the lead line sits above the question */
 .wm-ask__text { display: flex; flex-direction: column; gap: 16px; }
 .wm-ask__lead { max-width: 640px; font-size: 19px; line-height: 1.55; }
+
+/* Offer cards: extra top space so the status pill sits above the art, not on it */
+.wm-offer { padding-top: 60px; }

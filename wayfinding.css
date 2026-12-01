@@ -42,7 +42,7 @@
 .wf-note .un-note__box { grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); border: 1px solid rgb(254 249 242 / .9); background-color: rgb(254 249 242 / .68); }
 .wf-note .un-note__quote p { font-style: normal; font-size: 25px; line-height: 34px; }
 .wf-note .un-note__right { font-size: 17px; line-height: 28px; }
-.wf-note .un-note__right strong, .wf-outcomes strong, .wf-why__text strong { font-weight: 700; -webkit-text-stroke: .3px currentColor; }
+.wf-note .un-note__right strong, .wf-why__text strong { font-weight: 700; -webkit-text-stroke: .3px currentColor; }
 .wf-note__pill {
   padding: calc(4px + var(--pill-nudge, 0px)) 12px calc(3px - var(--pill-nudge, 0px));
   border: 1px solid rgb(26 48 49 / .25); border-radius: 999px; background-color: var(--cotton);
@@ -118,7 +118,6 @@
 .wf-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 32px; margin: 0; padding: 0; list-style: none; border-bottom: 1px solid rgb(26 48 49 / .3); }
 .wf-list li { display: flex; flex-direction: column; gap: 6px; padding: 18px 0 22px; border-top: 1px solid rgb(26 48 49 / .3); font-size: 16px; line-height: 26px; }
 .wf-list__title { font-family: var(--font-display); font-size: 21px; line-height: 28px; }
-.wf-outcomes { margin-top: 24px !important; font-size: 17px; line-height: 28px; }
 
 /* ---------- 10. In practice: six months, rows lined up with subgrid ---------- */
 .wf-goal { margin-bottom: clamp(40px, 5vw, 56px); align-items: baseline; }

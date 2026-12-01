@@ -1154,3 +1154,40 @@ section[id] { scroll-margin-top: 60px; }
   .why-rules { order: 2; }
   .why-band__head .why-band__callout { order: 3; padding-top: 8px; }
 }
+
+/* =============================================================
+   HOME v3 copy (Dec 2026)
+   ============================================================= */
+/* Who: the "Maybe you're…" openers in the serif (only Regular weights are licensed, so no bold) */
+#who .split__content strong { font-family: var(--font-display); font-weight: 400; color: var(--forest-green); }
+#who .split__content .who-maybe strong { font-size: 20px; }
+
+/* What gets lost, and what's possible: the step path, each step with a "When it works" line */
+.lost__intro { max-width: 860px; }
+.lost-steps .who-step { gap: 10px; }
+.lost-works { display: flex; flex-direction: column; gap: 6px; margin-top: 10px; padding-top: 16px; border-top: 1px solid rgb(26 48 49 / .2); color: var(--forest-green); }
+.lost-works .label { font-size: 11px; color: var(--forest-green); }
+.lost__close { margin-top: clamp(48px, 6vw, 72px); font-size: clamp(24px, 2.4vw, 30px); }
+@media screen and (max-width: 900px) {
+  .lost-steps .who-step { padding-bottom: 32px; }
+  .lost-works { grid-column: 2; }
+  .lost-steps .who-step__line { grid-row: 1 / span 3; }
+}
+
+/* Why: label + a sentence-length headline in the left column */
+.why-band__title { font-size: clamp(28px, 2.6vw, 36px); line-height: 1.25; }
+.why-band__head .why-band__callout { font-size: clamp(21px, 1.8vw, 24px); }
+
+/* Offer cards: name + line + one link; the link stretches over the card */
+.offer-card__cta { align-self: start; font-family: var(--font-label); font-size: 13px; letter-spacing: .1em; text-transform: uppercase; color: var(--carbon); text-decoration: none; padding-top: 12px; }
+.offer-card__cta::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
+.offer-card:hover .offer-card__cta { text-decoration: underline; text-underline-offset: 5px; text-decoration-thickness: 1px; }
+.offer-card__cta:focus-visible { outline: none; }
+/* line up the "When it works" rows across the four steps */
+@media screen and (min-width: 901px) {
+  .lost-steps { grid-template-rows: auto auto auto auto; }
+  .lost-steps .who-step { display: grid; grid-row: span 4; grid-template-rows: subgrid; row-gap: 10px; }
+  .lost-works { margin-top: 6px; align-self: start; }
+}
+/* Ways: the heading is a question with a one-line answer, so stack them */
+#ways .home-head { display: flex; flex-direction: column; gap: 20px; max-width: 760px; }

@@ -380,6 +380,7 @@
 
 /* learning the language: a vertical timeline, dot + year | story | optional side card */
 .about-timeline__heading { margin-bottom: clamp(36px, 5vw, 64px); }
+.about-timeline { margin: 0; padding: 0; list-style: none; }
 .about-timeline__row { position: relative; display: grid; grid-template-columns: 170px minmax(0, 560px) minmax(0, 1fr);
   gap: 20px clamp(32px, 4vw, 64px); align-items: start; padding: 0 0 56px 36px; }
 .about-timeline__row::before { content: ""; position: absolute; left: 0; top: 14px; width: 16px; height: 16px;
@@ -395,7 +396,7 @@
   background: var(--cotton); font-size: 15px; line-height: 1.45; }
 .about-timeline__card li { display: flex; flex-direction: column; gap: 2px; padding: 14px 0; }
 .about-timeline__card li + li { border-top: 1px solid var(--beige); }
-.about-timeline__card strong { font-weight: 700; }
+.about-timeline__card strong { font-weight: 700; -webkit-text-stroke: .3px currentColor; }
 @media screen and (max-width: 991px) {
   .about-timeline__row { grid-template-columns: 1fr; padding-bottom: 44px; }
   .about-timeline__card { justify-self: start; }
@@ -431,4 +432,4 @@
 .about-thanks__title { font-family: var(--font-display); font-size: clamp(24px, 2.2vw, 28px); line-height: 1.2; margin-bottom: 4px; }
 .about-thanks__places { border-bottom: 1px solid rgb(26 48 49 / .3); }
 .about-thanks__places li { display: flex; flex-direction: column; gap: 2px; padding: 12px 0; border-top: 1px solid rgb(26 48 49 / .3); font-size: 15px; line-height: 1.5; }
-.about-thanks__places strong { font-weight: 700; font-size: 16px; }
+.about-thanks__places strong { font-weight: 700; font-size: 16px; -webkit-text-stroke: .3px currentColor; }

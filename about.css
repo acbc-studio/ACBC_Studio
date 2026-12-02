@@ -377,3 +377,26 @@
   .about-began, .about-left { grid-template-columns: 1fr; }
   .about-left { padding-top: 20px; }
 }
+
+/* learning the language: a vertical timeline, dot + year | story | optional side card */
+.about-timeline__heading { margin-bottom: clamp(36px, 5vw, 64px); }
+.about-timeline__row { position: relative; display: grid; grid-template-columns: 170px minmax(0, 560px) minmax(0, 1fr);
+  gap: 20px clamp(32px, 4vw, 64px); align-items: start; padding: 0 0 56px 36px; }
+.about-timeline__row::before { content: ""; position: absolute; left: 0; top: 14px; width: 16px; height: 16px;
+  border: 1.5px solid var(--forest-green); border-radius: 50%; background: var(--forest-green); box-sizing: border-box; }
+.about-timeline__row::after { content: ""; position: absolute; left: 7px; top: 36px; bottom: -14px; border-left: 1.5px solid var(--forest-green); }
+.about-timeline__row--open::before { background: var(--stone); }
+.about-timeline__row--open::after { bottom: 0; border-left-style: dashed; }
+.about-timeline__when { display: flex; flex-direction: column; gap: 8px; }
+.about-timeline__year { font-family: var(--font-display); font-size: clamp(40px, 4.4vw, 56px); line-height: 1; color: var(--forest-green); }
+.about-timeline__tag { font-size: 12px; line-height: 1.35; }
+.about-timeline__text { display: flex; flex-direction: column; gap: 20px; }
+.about-timeline__card { justify-self: end; width: 100%; max-width: 300px; padding: 12px 24px; border-radius: var(--radius);
+  background: var(--cotton); font-size: 15px; line-height: 1.45; }
+.about-timeline__card li { display: flex; flex-direction: column; gap: 2px; padding: 14px 0; }
+.about-timeline__card li + li { border-top: 1px solid var(--beige); }
+.about-timeline__card strong { font-weight: 700; }
+@media screen and (max-width: 991px) {
+  .about-timeline__row { grid-template-columns: 1fr; padding-bottom: 44px; }
+  .about-timeline__card { justify-self: start; }
+}

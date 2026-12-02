@@ -58,17 +58,16 @@
   font-size: clamp(44px, 6vw, 80px);
   line-height: 1.08;
 }
-/* the illustration sits behind the headshot and shows beside its lower-left corner */
 .about-dedication { font-style: italic; font-size: 1.15em; line-height: 1.5; }
-.about-hero__media { position: relative; isolation: isolate; }
-.about-hero__orbit {
-  position: absolute;
-  z-index: -1;
-  left: -12%;
-  bottom: -12%;
-  width: 46%;
-  pointer-events: none;
-}
+/* hero: text left, photo full height and bleeding to the right edge, like the offering pages */
+.about-hero { display: flex; flex-wrap: wrap; align-items: stretch; background-color: var(--stone); }
+.about-hero__text { flex: 1 1 560px; min-width: 0; display: flex; align-items: center;
+  padding: 80px 64px 80px max(var(--gutter), calc(50% - 600px)); }
+.about-hero__inner { display: flex; flex-direction: column; gap: 20px; max-width: 640px; }
+.about-hero__media { position: relative; flex: 1 1 460px; min-height: 780px; overflow: hidden; background-color: var(--carbon); }
+.about-hero__photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
+/* cotton line graphic inside the photo frame, tucked into the lower left so it stays off the face */
+.about-hero__lines { position: absolute; left: -6%; bottom: -10%; width: 58%; max-width: 420px; opacity: .75; pointer-events: none; }
 
 /* =============================================================
    2–3. WHERE IT BEGAN · BETWEEN — seed head as a wide strip,
@@ -329,12 +328,13 @@
   .about-split,
   .about-split--media-first { grid-template-columns: 1fr; }
   .about-split--even { grid-template-columns: 1fr; }
-  .about-split > .about-photo,
-  .about-hero__media { max-width: 480px; }
+  .about-split > .about-photo { max-width: 480px; }
+  .about-hero { flex-direction: column; }
+  .about-hero__text { flex: none; padding: 56px var(--gutter) 48px; }
+  .about-hero__media { flex: none; min-height: 480px; }
   /* keep the image below the text when the photo comes first in the markup */
   .about-split--media-first > .about-photo { order: 1; }
 
-  .about-hero__orbit { left: -18%; width: 50%; }
 
   .about-know { grid-template-columns: 1fr; }
   .about-know__photo { max-width: 480px; height: auto; aspect-ratio: 3 / 4; }
@@ -349,7 +349,7 @@
    ≤ 767px — phone
    ============================================================= */
 @media screen and (max-width: 767px) {
-  .about-hero__orbit { left: -12px; bottom: -8%; width: 45%; }
+  .about-hero__media { min-height: 420px; }
 
   .about-crack { min-height: 0; }
   .about-crack__box { padding: 28px 20px; }

@@ -412,3 +412,12 @@
   .about-changed__cols { grid-template-columns: 1fr; }
   .about-changed__photo { aspect-ratio: 16 / 9; }
 }
+
+/* working toward: heading and intro left-aligned in two columns, closing line stays centred */
+.about-vision { align-items: stretch; text-align: left; }
+.about-vision__intro { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(24px, 4vw, 48px); }
+.about-vision .about-vision__cards { margin: 24px 0 16px; }
+.about-vision__close { align-self: center; text-align: center; }
+@media screen and (max-width: 991px) {
+  .about-vision__intro { grid-template-columns: 1fr; }
+}

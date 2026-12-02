@@ -400,3 +400,15 @@
   .about-timeline__row { grid-template-columns: 1fr; padding-bottom: 44px; }
   .about-timeline__card { justify-self: start; }
 }
+
+/* what changed me: the quote is the heading, a wide photo, then two columns */
+.about-changed { display: flex; flex-direction: column; gap: 20px; }
+.about-changed__title { max-width: 980px; font-size: clamp(36px, 4.6vw, 60px); line-height: 1.12; }
+.about-changed__photo { aspect-ratio: 4 / 1; margin: clamp(24px, 3vw, 40px) 0; object-position: 50% 42%; }
+.about-changed__cols { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 4vw, 64px); align-items: start; }
+.about-changed__close { padding-top: 24px; border-top: 1px solid rgb(191 196 153 / .45);
+  font-size: clamp(21px, 1.9vw, 24px); line-height: 1.45; }
+@media screen and (max-width: 991px) {
+  .about-changed__cols { grid-template-columns: 1fr; }
+  .about-changed__photo { aspect-ratio: 16 / 9; }
+}

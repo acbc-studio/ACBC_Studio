@@ -425,3 +425,10 @@
 /* the studio: one paragraph, left-aligned in a reading column */
 .about-studio--left { align-items: flex-start; gap: 16px; text-align: left; }
 .about-studio--left .about-studio__art { margin-bottom: 8px; }
+
+/* with gratitude: three titled columns; land as a ruled list of places */
+.about-thanks__col { display: flex; flex-direction: column; gap: 16px; }
+.about-thanks__title { font-family: var(--font-display); font-size: clamp(24px, 2.2vw, 28px); line-height: 1.2; margin-bottom: 4px; }
+.about-thanks__places { border-bottom: 1px solid rgb(26 48 49 / .3); }
+.about-thanks__places li { display: flex; flex-direction: column; gap: 2px; padding: 12px 0; border-top: 1px solid rgb(26 48 49 / .3); font-size: 15px; line-height: 1.5; }
+.about-thanks__places strong { font-weight: 700; font-size: 16px; }

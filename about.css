@@ -421,3 +421,7 @@
 @media screen and (max-width: 991px) {
   .about-vision__intro { grid-template-columns: 1fr; }
 }
+
+/* the studio: one paragraph, left-aligned in a reading column */
+.about-studio--left { align-items: flex-start; gap: 16px; text-align: left; }
+.about-studio--left .about-studio__art { margin-bottom: 8px; }

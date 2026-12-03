@@ -190,7 +190,6 @@
   .un-shift tr { display: block; padding: 16px 0; border-bottom: 1px solid rgb(26 48 49 / .2); }
   .un-shift td { display: block; width: auto !important; padding: 0 !important; border: 0 !important; }
   .un-shift td:first-child { margin-bottom: 6px; }
-  .un-door__line { display: none; }
 }
 @media (prefers-reduced-motion: reduce) {
   .un-fold__icon, .un-fold__icon svg { transition: none; }

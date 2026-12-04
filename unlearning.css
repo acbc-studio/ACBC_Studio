@@ -55,7 +55,7 @@
 .un-note__quote { margin: 0; }
 .un-note__quote p { font-family: var(--font-display); font-style: italic; font-size: clamp(24px, 2.4vw, 30px); line-height: 1.3; }
 .un-note__right { display: flex; flex-direction: column; align-items: flex-start; gap: 16px; }
-.un-note__right strong { font-weight: 700; }
+.un-note__right strong { font-weight: 700; -webkit-text-stroke: .3px currentColor; }
 
 /* ---------- 5. What the series is ---------- */
 .un-center-intro { display: flex; flex-direction: column; align-items: center; gap: 16px; max-width: 760px; margin: 0 auto clamp(40px, 5vw, 56px); text-align: center; }
@@ -200,10 +200,11 @@
 
 /* Testimonial from past workshops (same pattern as Wayfinding's wf-quote) */
 .un-quote__inner { display: flex; flex-direction: column; align-items: center; gap: 20px; max-width: calc(860px + var(--gutter) * 2); margin: 0 auto; text-align: center; }
-.un-quote__intro { max-width: 640px; margin-bottom: 12px; }
 .un-quote__text { margin: 0; }
-.un-quote__text p { font-family: var(--font-display); font-size: 26px; line-height: 38px; }
-.un-quote__cite { max-width: 640px; font-size: 12px; }
+.un-quote__text p { font-family: var(--font-display); font-size: 30px; line-height: 42px; }
+.un-quote__rule { display: block; width: 48px; height: 2px; margin: 8px 0; background-color: var(--deep-orange); }
+.un-quote__cite { display: flex; flex-direction: column; gap: 4px; font-size: 15px; line-height: 1.4; }
+.un-quote__cite strong { font-size: 17px; font-weight: 700; -webkit-text-stroke: .3px currentColor; }
 @media screen and (max-width: 767px) {
   .un-quote__text p { font-size: 22px; line-height: 32px; }
 }

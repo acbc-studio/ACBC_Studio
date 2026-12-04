@@ -1226,6 +1226,10 @@ section[id] { scroll-margin-top: 60px; }
 
 /* Ways: stone cards on the cotton band */
 #ways .offer-card { background-color: var(--stone); }
+/* taller cards: more room above the illustration and before the name;
+   illustrations sit on the bottom of their box so the campfire log lines up */
+#ways .offer-card { padding: 68px 28px 36px; }
+#ways .offer-card__image { margin-bottom: 28px; object-fit: contain; object-position: center bottom; }
 
 /* In their words: centred, one quote at a time */
 .testimonials-v4 .label { text-align: center; }

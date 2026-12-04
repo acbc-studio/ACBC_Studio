@@ -1,0 +1,11 @@
+/* =============================================================
+   ACBC Studio — essay pages (How I use AI)
+   One comfortable reading column on the site's tokens.
+   ============================================================= */
+.essay { display: flex; flex-direction: column; gap: 20px; max-width: 720px; margin: 0 auto; }
+.essay-hero { padding-bottom: clamp(40px, 5vw, 64px); }
+.essay__title { font-size: clamp(44px, 6vw, 72px); line-height: 1.08; }
+.essay__body { line-height: 1.65; }
+.essay__h2 { margin-top: 28px; font-size: clamp(28px, 3vw, 36px); line-height: 1.2; }
+.essay__body p + p { margin-top: 0; }
+.essay-section { padding-top: clamp(48px, 6vw, 72px); }

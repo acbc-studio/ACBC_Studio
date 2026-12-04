@@ -58,16 +58,16 @@
   font-size: clamp(44px, 6vw, 80px);
   line-height: 1.08;
 }
-/* the illustration sits behind the headshot and shows beside its lower-left corner */
-.about-hero__media { position: relative; isolation: isolate; }
-.about-hero__orbit {
-  position: absolute;
-  z-index: -1;
-  left: -12%;
-  bottom: -12%;
-  width: 46%;
-  pointer-events: none;
-}
+.about-dedication { font-style: italic; font-size: 1.15em; line-height: 1.5; }
+/* hero: text left, photo full height and bleeding to the right edge, like the offering pages */
+.about-hero { display: flex; flex-wrap: wrap; align-items: stretch; background-color: var(--stone); }
+.about-hero__text { flex: 1 1 560px; min-width: 0; display: flex; align-items: center;
+  padding: 80px 64px 80px max(var(--gutter), calc(50% - 600px)); }
+.about-hero__inner { display: flex; flex-direction: column; gap: 20px; max-width: 640px; }
+.about-hero__media { position: relative; flex: 1 1 460px; min-height: 780px; overflow: hidden; background-color: var(--carbon); }
+.about-hero__photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
+/* cotton line graphic inside the photo frame, tucked into the lower left so it stays off the face */
+.about-hero__lines { position: absolute; left: -6%; bottom: -10%; width: 58%; max-width: 420px; opacity: .75; pointer-events: none; }
 
 /* =============================================================
    2–3. WHERE IT BEGAN · BETWEEN — seed head as a wide strip,
@@ -328,12 +328,13 @@
   .about-split,
   .about-split--media-first { grid-template-columns: 1fr; }
   .about-split--even { grid-template-columns: 1fr; }
-  .about-split > .about-photo,
-  .about-hero__media { max-width: 480px; }
+  .about-split > .about-photo { max-width: 480px; }
+  .about-hero { flex-direction: column; }
+  .about-hero__text { flex: none; padding: 56px var(--gutter) 48px; }
+  .about-hero__media { flex: none; min-height: 480px; }
   /* keep the image below the text when the photo comes first in the markup */
   .about-split--media-first > .about-photo { order: 1; }
 
-  .about-hero__orbit { left: -18%; width: 50%; }
 
   .about-know { grid-template-columns: 1fr; }
   .about-know__photo { max-width: 480px; height: auto; aspect-ratio: 3 / 4; }
@@ -348,7 +349,7 @@
    ≤ 767px — phone
    ============================================================= */
 @media screen and (max-width: 767px) {
-  .about-hero__orbit { left: -12px; bottom: -8%; width: 45%; }
+  .about-hero__media { min-height: 420px; }
 
   .about-crack { min-height: 0; }
   .about-crack__box { padding: 28px 20px; }
@@ -362,3 +363,73 @@
   .about-band,
   .about-strip { aspect-ratio: 16 / 9; }
 }
+
+/* where it began: chapter opener (heading, pull line, photo | story), then "What it left me" */
+.about-began { display: grid; grid-template-columns: 5fr 6fr; gap: clamp(32px, 6vw, 112px); align-items: start; }
+.about-began__quote { font-family: var(--font-display); font-size: clamp(28px, 3vw, 40px); line-height: 1.2; color: var(--forest-green); }
+.about-began__photo { aspect-ratio: 4 / 3; margin-top: 12px; object-position: 50% 50%; }
+.about-left { display: grid; grid-template-columns: 1fr 3fr; gap: 24px clamp(32px, 6vw, 112px); align-items: center;
+  margin-top: clamp(48px, 6vw, 80px); border-top: 1px solid var(--forest-green); border-bottom: 1px solid var(--forest-green); }
+.about-left__label { color: var(--forest-green); }
+.about-left__list li { padding: 20px 0; font-size: var(--text-lg); line-height: 1.5; }
+.about-left__list li + li { border-top: 1px solid rgb(26 48 49 / .2); }
+@media screen and (max-width: 991px) {
+  .about-began, .about-left { grid-template-columns: 1fr; }
+  .about-left { padding-top: 20px; }
+}
+
+/* learning the language: a vertical timeline, dot + year | story | optional side card */
+.about-timeline__heading { margin-bottom: clamp(36px, 5vw, 64px); }
+.about-timeline { margin: 0; padding: 0; list-style: none; }
+.about-timeline__row { position: relative; display: grid; grid-template-columns: 170px minmax(0, 560px) minmax(0, 1fr);
+  gap: 20px clamp(32px, 4vw, 64px); align-items: start; padding: 0 0 56px 36px; }
+.about-timeline__row::before { content: ""; position: absolute; left: 0; top: 14px; width: 16px; height: 16px;
+  border: 1.5px solid var(--forest-green); border-radius: 50%; background: var(--forest-green); box-sizing: border-box; }
+.about-timeline__row::after { content: ""; position: absolute; left: 7px; top: 36px; bottom: -14px; border-left: 1.5px solid var(--forest-green); }
+.about-timeline__row--open::before { background: var(--stone); }
+.about-timeline__row--open::after { bottom: 0; border-left-style: dashed; }
+.about-timeline__when { display: flex; flex-direction: column; gap: 8px; }
+.about-timeline__year { font-family: var(--font-display); font-size: clamp(40px, 4.4vw, 56px); line-height: 1; color: var(--forest-green); }
+.about-timeline__tag { font-size: 12px; line-height: 1.35; }
+.about-timeline__text { display: flex; flex-direction: column; gap: 20px; }
+ul.about-timeline__card { justify-self: end; width: 100%; max-width: 300px; padding: 10px 24px; border-radius: var(--radius);
+  background: var(--cotton); font-size: 15px; line-height: 1.45; }
+.about-timeline__card li { display: flex; flex-direction: column; gap: 2px; padding: 14px 0; }
+.about-timeline__card li + li { border-top: 1px solid var(--beige); }
+.about-timeline__card strong { font-weight: 700; -webkit-text-stroke: .3px currentColor; }
+@media screen and (max-width: 991px) {
+  .about-timeline__row { grid-template-columns: 1fr; padding-bottom: 44px; }
+  .about-timeline__card { justify-self: start; }
+}
+
+/* what changed me: the quote is the heading, a wide photo, then two columns */
+.about-changed { display: flex; flex-direction: column; gap: 20px; }
+.about-changed__title { max-width: 980px; font-size: clamp(36px, 4.6vw, 60px); line-height: 1.12; }
+.about-changed__photo { aspect-ratio: 4 / 1; margin: clamp(24px, 3vw, 40px) 0; object-position: 50% 42%; }
+.about-changed__cols { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 4vw, 64px); align-items: start; }
+.about-changed__close { padding-top: 24px; border-top: 1px solid rgb(191 196 153 / .45);
+  font-size: clamp(21px, 1.9vw, 24px); line-height: 1.45; }
+@media screen and (max-width: 991px) {
+  .about-changed__cols { grid-template-columns: 1fr; }
+  .about-changed__photo { aspect-ratio: 16 / 9; }
+}
+
+/* working toward: heading and intro left-aligned in two columns, closing line stays centred */
+.about-vision { align-items: stretch; text-align: left; }
+.about-vision__intro { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(24px, 4vw, 48px); }
+.about-vision .about-vision__cards { margin: 24px 0 16px; }
+.about-vision__close { align-self: center; text-align: center; }
+@media screen and (max-width: 991px) {
+  .about-vision__intro { grid-template-columns: 1fr; }
+}
+
+/* the studio: one paragraph, left-aligned in a reading column */
+.about-studio--left { align-items: flex-start; gap: 16px; text-align: left; }
+.about-studio--left .about-studio__art { margin-bottom: 8px; }
+
+/* with gratitude: three titled columns; land as a ruled list of places */
+.about-thanks__col { display: flex; flex-direction: column; gap: 16px; }
+.about-thanks__title { font-family: var(--font-display); font-size: clamp(24px, 2.2vw, 28px); line-height: 1.2; margin-bottom: 4px; }
+.about-thanks__places { border-bottom: 1px solid rgb(26 48 49 / .3); }
+.about-thanks__places li { display: flex; flex-direction: column; gap: 2px; padding: 12px 0; border-top: 1px solid rgb(26 48 49 / .3); font-size: 15px; line-height: 1.5; }
+.about-thanks__places strong { font-weight: 700; font-size: 16px; -webkit-text-stroke: .3px currentColor; }

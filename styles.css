@@ -1119,7 +1119,7 @@ section[id] { scroll-margin-top: 60px; }
 
 /* Offer cards: rows aligned across the three cards; Best for / What changes as labelled fields */
 .offer-grid { grid-template-rows: auto; }
-.offer-card { display: grid; grid-row: span 6; grid-template-rows: subgrid; row-gap: 12px; padding: 28px; }
+.offer-card { display: grid; grid-row: span 5; grid-template-rows: subgrid; row-gap: 12px; padding: 28px; }
 .offer-card__image { max-width: 200px; margin-bottom: 4px; }
 .offer-card__label { margin-bottom: 0; }
 .offer-card__line { font-size: 19px; }

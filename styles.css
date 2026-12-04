@@ -1195,3 +1195,60 @@ section[id] { scroll-margin-top: 60px; }
 /* Offer descriptor: the noun line under each offer's verb name */
 .offer-kind { display: block; font-size: 15px; line-height: 1.4; color: rgb(26 48 49 / .78); }
 .offer-card .offer-kind, .about-card .offer-kind, .wm-offer .offer-kind { margin-top: -8px; }
+
+/* =============================================================
+   HOME v4 (Dec 2026 mockup)
+   Order: Who (cotton) · What gets lost (olive) · Why (forest) ·
+   Ways (cotton) · Note (olive) · In their words (cotton) · Letters (forest)
+   ============================================================= */
+/* Who: copy left with the two "Maybe" lines side by side, illustration right */
+.who-v4 { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: 48px clamp(40px, 6vw, 80px); align-items: center; }
+.who-v4__content { display: flex; flex-direction: column; gap: 28px; }
+.who-v4__maybes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; margin-top: 8px; }
+.who-v4__content strong { font-family: var(--font-display); font-weight: 400; font-size: 20px; color: var(--forest-green); }
+.who-v4__close { font-family: var(--font-display); font-size: clamp(20px, 1.8vw, 23px); line-height: 1.45; }
+.who-v4__illustration { width: 100%; max-width: 340px; height: auto; margin: 0 auto; }
+
+/* What gets lost: a short olive band, orbit left, two lines right */
+.lost-v4__inner { display: flex; align-items: center; gap: 40px clamp(40px, 6vw, 72px); max-width: 1040px; margin: 0 auto; }
+.lost-v4__orbit { flex: 0 1 220px; width: 100%; max-width: 220px; height: auto; }
+.lost-v4__text { flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 24px; }
+.lost-v4__text .heading { font-size: clamp(28px, 3.2vw, 38px); line-height: 1.25; }
+.lost-v4__text p { max-width: 720px; font-size: 20px; line-height: 1.6; }
+
+/* Why: label + headline left, intro and the work right, divided by an olive rule */
+.why-v4__grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px clamp(40px, 6vw, 80px); align-items: start; }
+.why-v4__head { display: flex; flex-direction: column; gap: 24px; }
+.why-v4__title { font-size: clamp(30px, 3.4vw, 44px); line-height: 1.2; }
+.why-v4__body { display: flex; flex-direction: column; gap: 28px; padding-top: 44px; color: var(--cotton); }
+.why-v4__body p { font-size: 20px; line-height: 1.6; }
+.why-v4__callout { padding-top: 24px; border-top: 1px solid rgb(191 196 153 / .5); }
+
+/* Ways: stone cards on the cotton band */
+#ways .offer-card { background-color: var(--stone); }
+
+/* In their words: centred, one quote at a time */
+.testimonials-v4 .label { text-align: center; }
+.testimonials-v4 .testimonial { align-items: center; padding-right: 0; text-align: center; }
+.testimonials-v4 .testimonial__pull { max-width: 900px; }
+.testimonials-v4 .testimonial__cite { align-items: center; padding-top: 0; border-top: 0; }
+.testimonials-v4 .carousel__controls { justify-content: center; }
+.testimonials-v4 .carousel__btn:hover { background-color: var(--stone); }
+
+/* Letters: centred on forest, no illustration */
+.letters-v4__inner { display: flex; flex-direction: column; align-items: center; gap: 20px; max-width: 680px; margin: 0 auto; text-align: center; }
+.letters-v4__label { color: var(--urban-olive); }
+.letters-v4__text { font-size: 20px; line-height: 1.6; }
+.letters-v4 .ghost-embed { max-width: 520px; margin-top: 12px; }
+
+@media screen and (max-width: 900px) {
+  .who-v4, .why-v4__grid { grid-template-columns: 1fr; }
+  .who-v4__illustration { max-width: 240px; margin: 0; }
+  .why-v4__body { padding-top: 0; }
+  .lost-v4__inner { flex-direction: column; align-items: flex-start; }
+  .lost-v4__orbit { flex: none; max-width: 160px; }
+  .lost-v4__text p, .why-v4__body p, .letters-v4__text { font-size: 18px; }
+}
+@media screen and (max-width: 640px) {
+  .who-v4__maybes { grid-template-columns: 1fr; gap: 20px; }
+}

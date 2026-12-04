@@ -53,8 +53,10 @@
 /* ---------- 5. In their words ---------- */
 .wf-quote__inner { display: flex; flex-direction: column; align-items: center; gap: 20px; max-width: calc(860px + var(--gutter) * 2); margin: 0 auto; text-align: center; }
 .wf-quote__text { margin: 0; }
-.wf-quote__text p { font-family: var(--font-display); font-size: 26px; line-height: 38px; }
-.wf-quote__cite { font-size: 12px; }
+.wf-quote__text p { font-family: var(--font-display); font-size: 30px; line-height: 42px; }
+.wf-quote__rule { display: block; width: 48px; height: 2px; margin: 8px 0; background-color: var(--deep-orange); }
+.wf-quote__cite { display: flex; flex-direction: column; gap: 4px; font-size: 15px; line-height: 1.4; }
+.wf-quote__cite strong { font-size: 17px; font-weight: 700; -webkit-text-stroke: .3px currentColor; }
 
 /* ---------- 8. How it works: the six-month strip ---------- */
 .wf-strip { display: flex; align-items: stretch; gap: 32px; margin: 0; padding: 0; list-style: none; }

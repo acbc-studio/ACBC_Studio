@@ -1240,9 +1240,9 @@ section[id] { scroll-margin-top: 60px; }
 .testimonials-v4 .carousel__btn:hover { background-color: var(--stone); }
 
 /* Letters: centred on forest, no illustration */
-.letters-v4__inner { display: flex; flex-direction: column; align-items: center; gap: 20px; max-width: 680px; margin: 0 auto; text-align: center; }
+.letters-v4__inner { display: flex; flex-direction: column; align-items: center; gap: 20px; max-width: 780px; margin: 0 auto; text-align: center; }
 .letters-v4__label { color: var(--urban-olive); }
-.letters-v4__text { font-size: 20px; line-height: 1.6; }
+.letters-v4__text { font-size: 20px; line-height: 1.6; text-wrap: pretty; }
 .letters-v4 .ghost-embed { max-width: 520px; margin-top: 12px; }
 
 @media screen and (max-width: 900px) {

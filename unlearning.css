@@ -197,3 +197,13 @@
 
 /* lineage paragraph, folded in under "Experts decide." */
 .un-experts__lineage { margin-top: 12px !important; max-width: 600px; }
+
+/* Testimonial from past workshops (same pattern as Wayfinding's wf-quote) */
+.un-quote__inner { display: flex; flex-direction: column; align-items: center; gap: 20px; max-width: calc(860px + var(--gutter) * 2); margin: 0 auto; text-align: center; }
+.un-quote__intro { max-width: 640px; margin-bottom: 12px; }
+.un-quote__text { margin: 0; }
+.un-quote__text p { font-family: var(--font-display); font-size: 26px; line-height: 38px; }
+.un-quote__cite { max-width: 640px; font-size: 12px; }
+@media screen and (max-width: 767px) {
+  .un-quote__text p { font-size: 22px; line-height: 32px; }
+}

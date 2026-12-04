@@ -1205,8 +1205,8 @@ section[id] { scroll-margin-top: 60px; }
 .who-v4 { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: 48px clamp(40px, 6vw, 80px); align-items: center; }
 .who-v4__content { display: flex; flex-direction: column; gap: 28px; }
 .who-v4__maybes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; margin-top: 8px; }
-.who-v4__content strong { font-family: var(--font-display); font-weight: 400; font-size: 20px; color: var(--forest-green); }
-.who-v4__close { font-family: var(--font-display); font-size: clamp(20px, 1.8vw, 23px); line-height: 1.45; }
+.who-v4__content strong { font-family: var(--font-display); font-weight: 400; font-size: inherit; color: inherit; }
+.who-v4__close { font-size: 18px; line-height: 1.6; color: var(--carbon); }
 .who-v4__illustration { width: 100%; max-width: 340px; height: auto; margin: 0 auto; }
 
 /* What gets lost: a short olive band, orbit left, two lines right */

@@ -1119,7 +1119,7 @@ section[id] { scroll-margin-top: 60px; }
 
 /* Offer cards: rows aligned across the three cards; Best for / What changes as labelled fields */
 .offer-grid { grid-template-rows: auto; }
-.offer-card { display: grid; grid-row: span 5; grid-template-rows: subgrid; row-gap: 12px; padding: 28px; }
+.offer-card { display: grid; grid-row: span 6; grid-template-rows: subgrid; row-gap: 12px; padding: 28px; }
 .offer-card__image { max-width: 200px; margin-bottom: 4px; }
 .offer-card__label { margin-bottom: 0; }
 .offer-card__line { font-size: 19px; }
@@ -1191,3 +1191,7 @@ section[id] { scroll-margin-top: 60px; }
 }
 /* Ways: the heading is a question with a one-line answer, so stack them */
 #ways .home-head { display: flex; flex-direction: column; gap: 20px; max-width: 760px; }
+
+/* Offer descriptor: the noun line under each offer's verb name */
+.offer-kind { display: block; font-size: 15px; line-height: 1.4; color: rgb(26 48 49 / .78); }
+.offer-card .offer-kind, .about-card .offer-kind, .wm-offer .offer-kind { margin-top: -8px; }

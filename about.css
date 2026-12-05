@@ -442,9 +442,3 @@ ul.about-timeline__card { justify-self: end; width: 100%; max-width: 300px; padd
 
 /* what changed me: foundational justice closes the section, full width under the two columns */
 .about-changed > .about-changed__close { max-width: 880px; margin-top: clamp(16px, 2vw, 28px); }
-
-/* timeline side card: same height as the paragraph beside it, projects spread evenly */
-@media screen and (min-width: 992px) {
-  ul.about-timeline__card { align-self: stretch; display: flex; flex-direction: column; justify-content: space-evenly; padding: 4px 22px; }
-  .about-timeline__card li { padding: 10px 0; }
-}

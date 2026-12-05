@@ -439,3 +439,6 @@ ul.about-timeline__card { justify-self: end; width: 100%; max-width: 300px; padd
   .about-began { align-items: stretch; }
   .about-began__photo { flex: 1 1 0; min-height: 240px; height: auto; aspect-ratio: auto; }
 }
+
+/* what changed me: foundational justice closes the section, full width under the two columns */
+.about-changed > .about-changed__close { max-width: 880px; margin-top: clamp(16px, 2vw, 28px); }

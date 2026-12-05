@@ -1282,3 +1282,7 @@ section[id] { scroll-margin-top: 60px; }
 .founder-note__text p:not(.label):not(.text-lg),
 .letters-v4__text { font-family: var(--font-body); font-size: 18px; line-height: 1.6; }
 .hero__lead { font-size: clamp(18px, 1.45vw, 20px); }
+
+/* Offer cards: image, name, one line, link (four rows, no descriptor) */
+#ways .offer-card { grid-row: span 4; }
+@media screen and (max-width: 991px) { #ways .offer-card { grid-row: auto; } }

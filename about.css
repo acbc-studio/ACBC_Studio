@@ -500,8 +500,8 @@ ul.about-timeline__card { justify-self: end; width: 100%; max-width: 300px; padd
   .about-know__grid .about-card__label { white-space: normal; }
 }
 
-/* hero: scale with the window like the Home hero, a little shorter since it holds only two lines */
+/* hero: the same height as the Home hero */
 @media screen and (min-width: 992px) {
-  .about-hero__media { min-height: min(72vh, 680px); }
+  .about-hero__media { min-height: min(82vh, 820px); }
   .about-hero__text { padding-top: 64px; padding-bottom: 64px; }
 }

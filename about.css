@@ -461,7 +461,8 @@ ul.about-timeline__card { justify-self: end; width: 100%; max-width: 300px; padd
 .about-timeline__row:last-child { padding-bottom: 0; }
 
 /* the crack: a little wider box for three paragraphs */
-.about-crack__box { max-width: 620px; }
+.about-crack__box { max-width: 900px; }
+.about-crack { min-height: 560px; }
 
 /* what changed me: now on stone, a regular section heading, two columns */
 .about-changed .heading { max-width: 900px; }

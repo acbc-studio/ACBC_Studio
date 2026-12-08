@@ -511,3 +511,8 @@ ul.about-timeline__card { justify-self: end; width: 100%; max-width: 300px; padd
   .about-intro { grid-template-columns: auto minmax(0, 1fr); }
   .about-intro .heading { white-space: nowrap; }
 }
+
+/* the crack: on desktop, zoom the photo so the figure stands in the open space to the right of the box */
+@media screen and (min-width: 992px) {
+  .about-crack__image { inset: auto; left: 0; top: 56%; width: 170%; height: auto; max-width: none; object-fit: fill; transform: translateY(-52%); }
+}

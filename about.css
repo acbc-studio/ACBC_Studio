@@ -505,3 +505,9 @@ ul.about-timeline__card { justify-self: end; width: 100%; max-width: 300px; padd
   .about-hero__media { min-height: min(82vh, 820px); }
   .about-hero__text { padding-top: 64px; padding-bottom: 64px; }
 }
+
+/* introduction: "Hi, I'm Andréanne Chu." on one line; its column fits the name, the paragraphs take the rest */
+@media screen and (min-width: 992px) {
+  .about-intro { grid-template-columns: auto minmax(0, 1fr); }
+  .about-intro .heading { white-space: nowrap; }
+}

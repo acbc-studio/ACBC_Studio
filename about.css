@@ -516,3 +516,23 @@ ul.about-timeline__card { justify-self: end; width: 100%; max-width: 300px; padd
 @media screen and (min-width: 992px) {
   .about-crack__image { inset: auto; left: 0; top: 56%; width: 170%; height: auto; max-width: none; object-fit: fill; transform: translateY(-52%); }
 }
+
+/* =============================================================
+   ABOUT type scale: matches Home (Dec 2026)
+   Heading 44 · Lead 26 (serif) · Body 18 · Small 15 · Label 14
+   The hero headline stays at 60, a sentence rather than Home's four words.
+   ============================================================= */
+main .heading,
+.about-studio-v3__text .heading,
+.about-fj__lead,
+.about-pull__line { font-size: clamp(30px, 3.4vw, 44px); line-height: 1.2; }
+
+.split__content .heading.about-invite,
+.about-thanks__title { font-size: clamp(22px, 2.2vw, 26px); line-height: 1.35; }
+
+.about-dedication { font-size: clamp(18px, 1.45vw, 20px); }
+.about-card, .about-vision__card,
+.about-studio-v3__text p:not(.label),
+.about-fj__inner p:not(.about-fj__lead) { font-size: 18px; line-height: 1.6; }
+
+.about-timeline__tag { font-size: 14px; }

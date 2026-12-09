@@ -326,3 +326,12 @@
   .wk-practices { grid-template-columns: 1fr; gap: 32px; margin-top: 48px; }
 }
 @media (prefers-reduced-motion: reduce) { .wk-way__link span { transition: none; } }
+
+/* Offering cards move like the Home cards: lift on hover, whole card clickable */
+.wk-way { position: relative; transition: transform .2s ease; }
+.wk-way:hover { transform: translateY(-4px); }
+.wk-way__link::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
+.wk-way:hover .wk-way__link span { transform: translateX(4px); }
+.wk-way__link:focus-visible { outline: none; }
+.wk-way:has(.wk-way__link:focus-visible) { outline: 2px solid var(--carbon); outline-offset: 4px; }
+@media (prefers-reduced-motion: reduce) { .wk-way { transition: none; } .wk-way:hover { transform: none; } }

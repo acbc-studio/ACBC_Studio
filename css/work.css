@@ -335,3 +335,7 @@
 .wk-way__link:focus-visible { outline: none; }
 .wk-way:has(.wk-way__link:focus-visible) { outline: 2px solid var(--carbon); outline-offset: 4px; }
 @media (prefers-reduced-motion: reduce) { .wk-way { transition: none; } .wk-way:hover { transform: none; } }
+
+/* Everyday Justice: the base list reset (ul[role="list"]) was removing the space above the practices */
+.wk-practices[role="list"] { margin-top: 64px; }
+@media screen and (max-width: 600px) { .wk-practices[role="list"] { margin-top: 48px; } }

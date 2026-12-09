@@ -360,3 +360,12 @@
   .wf2-card, .wf2-price__box { padding: 26px 22px; }
 }
 @media (prefers-reduced-motion: reduce) { .wf2-plus::before, .wf2-plus::after { transition: none; } }
+
+/* Four area cards: room for each "What changes" line to fit on three lines.
+   The cards bleed 16px past the content edge so their text lines up with the label above. */
+.wf2-area__line { font-size: 15px; line-height: 1.55; }
+@media screen and (min-width: 1100px) {
+  .wf2-areas { margin-left: -16px; margin-right: -16px; column-gap: 16px; }
+  .wf2-area__top { padding-left: 18px; padding-right: 18px; }
+  .wf2-area__fold { padding-left: 18px; padding-right: 18px; }
+}

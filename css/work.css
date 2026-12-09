@@ -272,8 +272,8 @@
 .wk-way__meta { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 12px; }
 .wk-way__pill {
   padding: calc(4px + var(--pill-nudge)) 12px calc(4px - var(--pill-nudge));
-  border-radius: 999px; background-color: var(--peach);
-  font-family: var(--font-label); font-size: 12px; line-height: 16px; letter-spacing: .08em; text-transform: uppercase;
+  border: 1px solid rgb(26 48 49 / .25); border-radius: 999px; background-color: var(--butter);
+  font-family: var(--font-label); font-size: 12px; line-height: 16px; letter-spacing: .1em; text-transform: uppercase;
 }
 .wk-way__title { font-size: clamp(26px, 2.4vw, 32px); line-height: 1.25; }
 .wk-way__link {

@@ -377,3 +377,23 @@
 /* Colour sequence (Dec 2026): cotton base, olive and forest for rhythm, stone for cards */
 .wf-quote.section--forest .wf-quote__cite { color: var(--cotton); }
 .section--olive .wf2-grant__seg--funded { background-color: var(--stone); }
+
+/* Why it keeps happening, v2 figure: the stretches that land on you are the figure;
+   the project is a short, quiet block in between */
+.wf2-grant { grid-template-columns: 3fr 1.6fr 3fr; gap: 0 10px; border-top: 0; margin: 24px 0; }
+.wf2-grant__seg, .wf2-grant__seg--project, .wf2-grant__seg--end { gap: 10px; padding: 0; background-color: transparent; text-align: left; align-items: flex-start; }
+.wf2-grant__seg--end { align-items: flex-end; text-align: right; }
+.wf2-grant__bar { display: block; width: 100%; }
+.wf2-grant__seg--you .wf2-grant__bar { height: 4px; border-radius: 2px; background-color: var(--carbon); }
+.wf2-grant__seg--you .wf2-grant__cap { font-family: var(--font-display); font-size: clamp(22px, 2.2vw, 28px); font-style: normal; line-height: 1.2; }
+.wf2-grant__seg--project { align-items: center; text-align: center; }
+.wf2-grant__seg--project .wf2-grant__bar { height: 4px; border-top: 1.5px dashed rgb(26 48 49 / .5); margin-top: 1px; }
+.wf2-grant__seg--project .label, .wf2-grant__seg--project .wf2-grant__cap { color: rgb(26 48 49 / .7); }
+.wf2-grant__seg--project .wf2-grant__cap { font-family: var(--font-body); font-size: 15px; font-style: normal; line-height: 1.4; }
+.section--olive .wf2-grant__seg--funded { background-color: transparent; }
+@media screen and (max-width: 600px) {
+  .wf2-grant { grid-template-columns: 2fr 1.4fr 2fr; }
+  .wf2-grant__seg--end { align-items: flex-end; text-align: right; }
+  .wf2-grant__seg--project { align-items: center; text-align: center; }
+  .wf2-grant__seg--you .wf2-grant__cap { font-size: 19px; }
+}

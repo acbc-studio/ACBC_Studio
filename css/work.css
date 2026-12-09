@@ -217,7 +217,10 @@
 .wk-intro .label { margin-bottom: -4px; }
 
 /* Hero */
-.wk-hero .wm-hero__media { min-height: 640px; }
+/* same height as the Home hero */
+.wk-hero { min-height: min(82vh, 820px); }
+.wk-hero .wm-hero__media { min-height: 0; }
+.wk-hero .wm-hero__text { padding-top: 56px; padding-bottom: 56px; }
 .wk-hero .wm-hero__title { font-size: clamp(40px, 4.4vw, 60px); line-height: 1.1; }
 .wk-hero__lead { max-width: 560px; font-size: clamp(18px, 1.45vw, 20px); line-height: 1.6; }
 
@@ -312,6 +315,7 @@
   .wk-practices { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media screen and (max-width: 900px) {
+  .wk-hero { min-height: 0; }
   .wk-hero .wm-hero__media { min-height: 380px; }
   .wk-orbit { flex-direction: column; align-items: flex-start; }
   .wk-orbit__art { flex: none; max-width: 220px; }

@@ -369,3 +369,7 @@
   .wf2-area__top { padding-left: 18px; padding-right: 18px; }
   .wf2-area__fold { padding-left: 18px; padding-right: 18px; }
 }
+
+/* Area icons sit beside each name */
+.wf2-area__head { display: flex; align-items: center; gap: 12px; }
+.wf2-area__head img { flex: none; width: 44px; height: 44px; }

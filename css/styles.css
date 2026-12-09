@@ -7,17 +7,17 @@
 /* ---------- Fonts ---------- */
 @font-face {
   font-family: "Aesthet Nova";
-  src: url("assets/fonts/AesthetNova-Regular.otf") format("opentype");
+  src: url("../assets/fonts/AesthetNova-Regular.otf") format("opentype");
   font-weight: 400; font-style: normal; font-display: swap;
 }
 @font-face {
   font-family: "Adelle Sans";
-  src: url("assets/fonts/AdelleSans-Regular.otf") format("opentype");
+  src: url("../assets/fonts/AdelleSans-Regular.otf") format("opentype");
   font-weight: 400; font-style: normal; font-display: swap;
 }
 @font-face {
   font-family: "Acumin Pro";
-  src: url("assets/fonts/AcuminPro-Regular.otf") format("opentype");
+  src: url("../assets/fonts/AcuminPro-Regular.otf") format("opentype");
   font-weight: 400; font-style: normal; font-display: swap;
 }
 

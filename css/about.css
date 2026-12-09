@@ -500,7 +500,7 @@ ul.about-timeline__card { justify-self: end; width: 100%; max-width: 300px; padd
   .about-know__grid .about-card__label { white-space: normal; }
 }
 
-/* hero: the same height as the Home hero */
+/* hero: fills the screen on laptops and desktops */
 @media screen and (min-width: 992px) {
   /* fills the screen below the 60px header (+1px border) */
   .about-hero__media { min-height: min(calc(100vh - 61px), 1000px); min-height: min(calc(100svh - 61px), 1000px); }

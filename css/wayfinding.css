@@ -226,11 +226,14 @@
 .wf2-narrow > .label + .heading { margin-top: -4px; }
 
 /* Hero: fills the screen below the header on laptops and desktops */
-.wf2-hero__lead { max-width: 600px; font-size: 18px; line-height: 1.6; }
+.wf2-hero__lead { max-width: 600px; font-size: clamp(18px, 1.45vw, 20px); line-height: 1.6; }
 @media screen and (min-width: 901px) {
   .wf2-hero { min-height: min(calc(100vh - 61px), 1000px); min-height: min(calc(100svh - 61px), 1000px); }
   .wf2-hero .wm-hero__media { min-height: 0; }
-  .wf2-hero .wm-hero__text { padding-top: 56px; padding-bottom: 56px; }
+  .wf2-hero .wm-hero__text { flex: 1 1 64%; padding-top: 56px; padding-bottom: 56px; }
+  /* narrower photo, wider text column */
+  .wf2-hero .wm-hero__media { flex: 0 0 32%; }
+  .wf2-hero .wm-hero__inner { max-width: 800px; }
 }
 .wf2-hero .wm-hero__title { font-size: clamp(40px, 4.4vw, 60px); line-height: 1.1; }
 

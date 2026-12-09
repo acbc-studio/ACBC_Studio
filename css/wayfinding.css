@@ -263,7 +263,7 @@
 .wf-note .un-note__right { display: flex; flex-direction: column; gap: 14px; }
 
 /* How it works: four steps */
-.wf2-strip { display: grid; grid-template-columns: 2fr 3fr 3fr 2fr; gap: 16px; margin: 48px 0 0; padding: 0; list-style: none; }
+.wf2-strip { display: grid; grid-template-columns: 2fr 4fr 2fr; gap: 16px; margin: 48px 0 0; padding: 0; list-style: none; }
 .wf2-step { display: flex; flex-direction: column; gap: 10px; padding: 24px; border-radius: var(--radius); font-size: 16px; line-height: 1.55; }
 .wf2-step--end { border: 1px solid rgb(26 48 49 / .35); }
 .wf2-step--q { border: 1px solid var(--beige); background-color: var(--stone); }
@@ -344,7 +344,7 @@
 
 @media screen and (max-width: 991px) {
   .wf2-areas { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .wf2-strip { grid-template-columns: 1fr 1fr; }
+  .wf2-strip { grid-template-columns: 1fr; }
 }
 @media screen and (max-width: 900px) {
   .wf2-pair, .wf2-cards, .wf2-included, .wf2-list, .wf2-price, .wf2-wont { grid-template-columns: 1fr; }

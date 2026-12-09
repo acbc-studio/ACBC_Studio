@@ -217,8 +217,8 @@
 .wk-intro .label { margin-bottom: -4px; }
 
 /* Hero */
-/* same height as the Home hero */
-.wk-hero { min-height: min(82vh, 820px); }
+/* fills the screen below the 60px header (+1px border) */
+.wk-hero { min-height: min(calc(100vh - 61px), 1000px); min-height: min(calc(100svh - 61px), 1000px); }
 .wk-hero .wm-hero__media { min-height: 0; }
 .wk-hero .wm-hero__text { padding-top: 56px; padding-bottom: 56px; }
 .wk-hero .wm-hero__title { font-size: clamp(40px, 4.4vw, 60px); line-height: 1.1; }

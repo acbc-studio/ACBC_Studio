@@ -218,3 +218,4 @@
 .sm-fig__whokey { grid-column: 2 / -1; margin-top: 12px; }
 .sm-fig__legend { margin-top: 28px; }
 .sm-fig__who .sm-fig__whokey { margin-top: 12px; }
+.sm-fig__who .sm-fig__whokey { grid-column: 1 / -1; }

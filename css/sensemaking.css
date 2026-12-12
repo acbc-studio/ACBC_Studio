@@ -199,3 +199,6 @@
 
 /* Hero line art: sized to match Wayfinding's (Dec 2026) */
 .sm-hero__lines { width: 120%; }
+
+/* Figure: the step pills share the figure's columns exactly (no list indent) */
+.sm-fig__steps[role="list"] { grid-template-columns: subgrid; padding: 0; list-style: none; }

@@ -196,3 +196,6 @@
   .sm-hold__card--main .sm-s-stack { gap: 6px; }
   .sm-hold__card--main > .label { margin-top: 16px; }
 }
+
+/* Hero line art: sized to match Wayfinding's (Dec 2026) */
+.sm-hero__lines { width: 120%; }

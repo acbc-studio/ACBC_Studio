@@ -397,3 +397,6 @@
   .wf2-grant__seg--project { align-items: center; text-align: center; }
   .wf2-grant__seg--you .wf2-grant__cap { font-size: 19px; }
 }
+
+/* Hero line art: larger, matching the Sensemaking hero's size (Dec 2026) */
+.wf2-hero .wf-hero__lines { width: 125%; max-width: none; opacity: .9; }

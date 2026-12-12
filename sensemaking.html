@@ -25,7 +25,7 @@
   <link rel="stylesheet" href="css/work.css?v=17">
   <link rel="stylesheet" href="css/unlearning.css?v=6">
   <link rel="stylesheet" href="css/wayfinding.css?v=14">
-  <link rel="stylesheet" href="css/sensemaking.css?v=10">
+  <link rel="stylesheet" href="css/sensemaking.css?v=11">
 </head>
 
 <body class="page-sensemaking page-work">
@@ -178,7 +178,8 @@
 
         <div class="sm-figcard">
           <p class="label wf2-small-label sm-figcard__hint" aria-hidden="true">Swipe to see all five steps →</p>
-          <div class="sm-figcard__scroll">
+          <div class="sm-figcard__frame">
+          <div class="sm-figcard__scroll" id="sm-fig-scroll">
             <figure class="sm-fig" aria-labelledby="sm-fig-title">
               <p class="label sm-fig__eyebrow">Illustrative example</p>
               <h3 class="sm-fig__title" id="sm-fig-title">The path to SNAP, as families might describe it</h3>
@@ -260,6 +261,11 @@
               </div>
               <figcaption class="sm-fig__credit">An illustrative figure, adapted from past work to show what a Shared Compass can look like. Created with the support of AI tools.</figcaption>
             </figure>
+          </div>
+          <span class="sm-figcard__fade" aria-hidden="true"></span>
+          </div>
+          <div class="sm-figcard__more">
+            <button class="btn btn--primary sm-figcard__toggle" type="button" aria-expanded="false" aria-controls="sm-fig-scroll"><span class="btn__label">See the whole example</span></button>
           </div>
         </div>
       </div>
@@ -541,6 +547,6 @@
   </footer>
 
 <script src="js/script.js?v=4" defer></script>
-<script src="js/offering.js?v=7" defer></script>
+<script src="js/offering.js?v=9" defer></script>
 </body>
 </html>

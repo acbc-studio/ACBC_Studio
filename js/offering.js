@@ -255,3 +255,31 @@
   window.addEventListener('resize', equalize);
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(equalize);
 })();
+
+/* Sensemaking figure: starts as a cropped preview; the button shows the whole example */
+(function () {
+  var card = document.querySelector('.sm-figcard');
+  if (!card) return;
+  var box = card.querySelector('.sm-figcard__scroll');
+  var btn = card.querySelector('.sm-figcard__toggle');
+  var label = btn.querySelector('.btn__label');
+  var still = window.matchMedia('(prefers-reduced-motion: reduce)');
+  card.classList.add('is-collapsible');
+  btn.addEventListener('click', function () {
+    var open = btn.getAttribute('aria-expanded') !== 'true';
+    btn.setAttribute('aria-expanded', String(open));
+    label.textContent = open ? 'Show less' : 'See the whole example';
+    if (still.matches) { card.classList.toggle('is-open', open); return; }
+    if (open) {
+      box.style.maxHeight = box.scrollHeight + 'px';
+      card.classList.add('is-open');
+      setTimeout(function () { if (card.classList.contains('is-open')) box.style.maxHeight = ''; }, 500);
+    } else {
+      box.style.maxHeight = box.scrollHeight + 'px';
+      card.classList.remove('is-open');
+      requestAnimationFrame(function () { requestAnimationFrame(function () { box.style.maxHeight = ''; }); });
+      var top = card.getBoundingClientRect().top;
+      if (top < 0) card.scrollIntoView({ block: 'start' });
+    }
+  });
+})();

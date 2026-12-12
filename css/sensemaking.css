@@ -202,3 +202,14 @@
 
 /* Figure: the step pills share the figure's columns exactly (no list indent) */
 .sm-fig__steps[role="list"] { grid-template-columns: subgrid; padding: 0; list-style: none; }
+
+/* Figure: a cropped preview that expands. The whole figure stays in the page; it's only clipped. */
+.sm-figcard__frame { position: relative; }
+.sm-figcard.is-collapsible .sm-figcard__scroll { max-height: 470px; overflow-y: hidden; transition: max-height .45s ease; }
+.sm-figcard.is-collapsible.is-open .sm-figcard__scroll { max-height: none; }
+.sm-figcard__fade { display: none; position: absolute; left: 0; right: 0; bottom: 0; height: 180px; background: linear-gradient(to bottom, rgb(250 240 227 / 0), var(--stone)); pointer-events: none; }
+.sm-figcard.is-collapsible:not(.is-open) .sm-figcard__fade { display: block; }
+.sm-figcard__more { display: none; justify-content: center; margin-top: 20px; }
+.sm-figcard.is-collapsible .sm-figcard__more { display: flex; }
+.sm-figcard__toggle { padding: 0; border: 0; background: none; cursor: pointer; }
+@media (prefers-reduced-motion: reduce) { .sm-figcard.is-collapsible .sm-figcard__scroll { transition: none; } }

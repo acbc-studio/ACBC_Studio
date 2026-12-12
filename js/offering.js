@@ -228,3 +228,30 @@
   });
   if (location.hash === '#join') openJoin(false);
 })();
+
+/* Sensemaking, How it works: the three "What happens" folds open and close together,
+   and each part inside them lines up across the cards, so the open cards match. */
+(function () {
+  var row = document.querySelector('.sm-months');
+  if (!row) return;
+  var folds = Array.prototype.slice.call(row.querySelectorAll('.wf2-area__fold'));
+  var wide = window.matchMedia('(min-width: 992px)');
+  function equalize() {
+    var cols = folds.map(function (f) { return Array.prototype.slice.call(f.querySelectorAll('.wf2-area__more > *')); });
+    cols.forEach(function (c) { c.forEach(function (el) { el.style.minHeight = ''; }); });
+    if (!wide.matches || !folds.every(function (f) { return f.open; })) return;
+    for (var i = 0; i < cols[0].length; i++) {
+      var h = 0;
+      cols.forEach(function (c) { if (c[i]) h = Math.max(h, c[i].getBoundingClientRect().height); });
+      cols.forEach(function (c) { if (c[i]) c[i].style.minHeight = h + 'px'; });
+    }
+  }
+  folds.forEach(function (f) {
+    f.addEventListener('toggle', function () {
+      if (wide.matches) folds.forEach(function (o) { if (o !== f && o.open !== f.open) o.open = f.open; });
+      equalize();
+    });
+  });
+  window.addEventListener('resize', equalize);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(equalize);
+})();

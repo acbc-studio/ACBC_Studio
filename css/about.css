@@ -272,7 +272,7 @@
 .about-columns--three { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(24px, 3vw, 48px); }
 
 /* with gratitude as a postscript: label + thin rule, smaller text, less padding */
-.about-ps { padding: clamp(48px, 6vw, 80px) 0; }
+.about-ps { padding: var(--space-band) 0; }
 .about-ps__head { display: flex; align-items: center; gap: 16px; margin-bottom: 28px; }
 .about-ps__head span { flex: 1; border-top: 1px solid var(--carbon); }
 .about-ps .about-columns { margin-top: 0; font-size: 16px; line-height: 1.6; }
@@ -289,7 +289,7 @@
 .about-invite { font-family: var(--font-display); font-size: clamp(24px, 2.4vw, 30px); line-height: 1.3; }
 
 /* pull band: a short pause, the line fits on one line on desktop */
-.about-pull-band { padding: clamp(48px, 6vw, 88px) 0; }
+.about-pull-band { padding: var(--space-band) 0; }
 .about-pull { max-width: calc(1000px + var(--gutter) * 2); gap: 16px; }
 .about-pull__line { font-size: clamp(30px, 3.6vw, 48px); }
 .about-pull p:not(.about-pull__line) { max-width: 760px; }

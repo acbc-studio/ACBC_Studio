@@ -71,6 +71,26 @@ Aesthet Nova (headings) · Adelle Sans (body) · Acumin Pro (labels)
 
 Only regular weights of the fonts are licensed, so avoid bold headings.
 
+## Spacing
+
+Every section uses one of two spacing sizes, set once at the top of
+`css/styles.css`:
+
+| Size | Space above and below | Use it for |
+|---|---|---|
+| Section (`--space-section`) | 128px on laptops, down to 64px on phones | every full section: copy, cards, quotes, photo sections, closings |
+| Band (`--space-band`) | 80px on laptops, down to 48px on phones | short one-line strips that sit between sections, like a pull quote or a P.S. |
+
+A plain `section` gets the section size automatically. To make a band, add
+`section--band`, e.g. `<section class="section section--band section--peach">`.
+Bands in use: the About pull quote and P.S., and the Work with me hinge line.
+
+Don't set a section's padding by hand. If something needs more or less room,
+change the token, so every page moves together. The How I use AI essay is the one
+exception: its title and text read as one article, so they sit closer together.
+
+## Changing styles
+
 When you change a stylesheet, bump the `?v=` number where the page links to it
 (e.g. `css/styles.css?v=48` to `?v=49`) so browsers fetch the new version.
 

@@ -47,6 +47,10 @@
   --gutter: clamp(16px, 5vw, 64px);
   --max-width: 1200px;
   --radius: 16px;
+  /* Spacing between sections (see README, Spacing).
+     Section: every full section. Band: short one-line strips. */
+  --space-section: clamp(64px, 9vw, 128px);
+  --space-band:    clamp(48px, 6vw, 80px);
 }
 
 /* ---------- Base ---------- */
@@ -87,7 +91,8 @@ a, button { -webkit-tap-highlight-color: transparent; }
   padding: 0 var(--gutter);
 }
 
-.section { padding: clamp(64px, 9vw, 128px) 0; }
+.section { padding: var(--space-section) 0; }
+.section.section--band { padding: var(--space-band) 0; }
 /* keep anchored sections clear of the sticky header */
 section[id] { scroll-margin-top: 60px; }
 .section--cotton   { background-color: var(--cotton); }
@@ -547,7 +552,7 @@ section[id] { scroll-margin-top: 60px; }
 /* =============================================================
    6. TESTIMONIALS
    ============================================================= */
-#testimonials { padding: clamp(56px, 7vw, 96px) 0; }
+#testimonials { padding: var(--space-section) 0; }
 #testimonials .label { margin-bottom: 32px; }
 
 /* One testimonial at a time. The track is a native scroll-snap strip, so it
@@ -880,7 +885,7 @@ section[id] { scroll-margin-top: 60px; }
 }
 
 /* ---------- Home · founder note (between "Who this is for" and Everyday Justice) ---------- */
-.founder-note { padding-block: clamp(56px, 6vw, 88px); }
+.founder-note { padding-block: var(--space-section); }
 .founder-note__inner { display: flex; align-items: center; gap: clamp(28px, 4vw, 56px); max-width: 960px; }
 .founder-note__photo { flex: 0 0 auto; width: 180px; height: 180px; border-radius: 50%; object-fit: cover; object-position: 50% 30%; }
 .founder-note__text { display: flex; flex-direction: column; align-items: flex-start; gap: 16px; }

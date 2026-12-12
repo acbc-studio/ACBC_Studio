@@ -213,3 +213,8 @@
 .sm-figcard.is-collapsible .sm-figcard__more { display: flex; }
 .sm-figcard__toggle { padding: 0; border: 0; background: none; cursor: pointer; }
 @media (prefers-reduced-motion: reduce) { .sm-figcard.is-collapsible .sm-figcard__scroll { transition: none; } }
+
+/* Figure: the dot key sits under the "who decides" rows; the colour key stays under the priorities */
+.sm-fig__whokey { grid-column: 2 / -1; margin-top: 12px; }
+.sm-fig__legend { margin-top: 28px; }
+.sm-fig__who .sm-fig__whokey { margin-top: 12px; }

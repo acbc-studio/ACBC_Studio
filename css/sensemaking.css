@@ -181,3 +181,10 @@
   .sm-sketch--kit { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .sm-sketch--compass { grid-template-columns: 64px 1fr; padding: 14px; }
 }
+
+/* What's included: the sketches in the two smaller cards peek up from the bottom edge,
+   cut off by the card like a peek, not shown whole */
+.sm-hold__card:not(.sm-hold__card--main) { overflow: hidden; padding-bottom: 0; }
+.sm-hold__card .sm-sketch--changed { margin-top: auto; margin-bottom: -22px; padding-bottom: 34px; }
+.sm-hold__card .sm-sketch--kit { margin-top: auto; margin-bottom: -26px; }
+.sm-hold__card .sm-sketch--kit .sm-kit { padding-bottom: 36px; }

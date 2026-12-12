@@ -24,9 +24,6 @@
   position: absolute; left: 50%; top: 50%; width: 150%; max-width: none;
   transform: translate(-50%, -50%); opacity: .85; pointer-events: none;
 }
-@media screen and (min-width: 901px) {
-  .sm-hero .wm-hero__media { flex-basis: 36%; }
-}
 
 /* ---------- 3. Why it keeps happening ---------- */
 .sm-why { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px clamp(48px, 7vw, 96px); align-items: center; }

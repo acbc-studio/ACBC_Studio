@@ -220,3 +220,6 @@
 .sm-fig__who .sm-fig__whokey { margin-top: 12px; }
 .sm-fig__who .sm-fig__whokey { grid-column: 1 / -1; }
 .sm-fig__who .sm-fig__whokey { margin-top: 28px; margin-bottom: 8px; }
+
+/* Hero: a little more room above the buttons, so they sit at the same height as Wayfinding's */
+@media screen and (min-width: 901px) { .sm-hero .un-actions { padding-top: 33px; } }

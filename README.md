@@ -83,7 +83,7 @@ Every section uses one of two spacing sizes, set once at the top of
 
 A plain `section` gets the section size automatically. To make a band, add
 `section--band`, e.g. `<section class="section section--band section--peach">`.
-Bands in use: the About pull quote and P.S., and the Work with me hinge line.
+Bands in use: the About pull quote and P.S.
 
 Don't set a section's padding by hand. If something needs more or less room,
 change the token, so every page moves together. The How I use AI essay is the one

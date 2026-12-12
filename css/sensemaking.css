@@ -188,3 +188,14 @@
 .sm-hold__card .sm-sketch--changed { margin-top: auto; margin-bottom: -22px; padding-bottom: 34px; }
 .sm-hold__card .sm-sketch--kit { margin-top: auto; margin-bottom: -26px; }
 .sm-hold__card .sm-sketch--kit .sm-kit { padding-bottom: 36px; }
+
+/* What's included: the Compass sketch takes the room in the tall card; the copy sits at the bottom */
+@media screen and (min-width: 901px) {
+  .sm-hold__card--main .sm-sketch--compass { flex: 1 0 auto; align-content: center; grid-template-columns: 100px 1fr; row-gap: 26px; padding: 32px 28px; font-size: 13px; }
+  .sm-hold__card--main .sm-sketch__star { padding: 12px 14px; font-size: 14px; }
+  .sm-hold__card--main .sm-s-pill { height: 16px; }
+  .sm-hold__card--main .sm-s-q { font-size: 22px; }
+  .sm-hold__card--main .sm-s-box { height: 18px; }
+  .sm-hold__card--main .sm-s-stack { gap: 6px; }
+  .sm-hold__card--main > .label { margin-top: 16px; }
+}

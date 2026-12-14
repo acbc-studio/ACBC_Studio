@@ -12,10 +12,23 @@
 .essay__h2 { font-size: clamp(28px, 3vw, 36px); line-height: 1.2; }
 .essay__body p + p { margin-top: 0; }
 
-/* Contents list under the opening paragraph. Rows reuse the FAQ
-   accordion style (styles.css) so they look the same as the
-   offering pages' FAQ, but each row is a link to its part. */
+/* Contents list under the opening paragraph. Same lines and heading
+   size as the FAQ, but numbered rows with a plain down arrow, since each
+   row jumps to its part rather than opening in place. */
 .essay-toc { margin-top: 20px; }
 .essay-toc__label { margin-bottom: 12px; }
-.essay-toc__list { padding: 0; margin: 0; list-style: none; }
-.essay-toc .faq__q { color: inherit; text-decoration: none; }
+.essay-toc__list { padding: 0; margin: 0; list-style: none; border-top: 1px solid rgba(26, 48, 49, .2); }
+.essay-toc__list li { border-bottom: 1px solid rgba(26, 48, 49, .2); }
+.essay-toc__list a {
+  display: flex; align-items: baseline; gap: 20px;
+  padding: 22px 0; color: inherit; text-decoration: none;
+  font-family: var(--font-display); font-size: clamp(20px, 2vw, 24px); line-height: 1.3;
+}
+.essay-toc__num { flex: none; width: 28px; }
+.essay-toc__text { flex: 1; min-width: 0; }
+.essay-toc__arrow { flex: none; align-self: center; width: 14px; height: 18px; transition: transform .2s ease; }
+.essay-toc__list a:hover .essay-toc__arrow,
+.essay-toc__list a:focus-visible .essay-toc__arrow { transform: translateY(3px); }
+.essay-toc__list a:focus-visible { outline: 2px solid var(--carbon); outline-offset: 4px; border-radius: 4px; }
+@media (max-width: 600px) { .essay-toc__list a { gap: 16px; padding: 18px 0; } }
+@media (prefers-reduced-motion: reduce) { .essay-toc__arrow { transition: none; } }

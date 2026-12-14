@@ -220,3 +220,7 @@
 .sm-fig__who .sm-fig__whokey { margin-top: 12px; }
 .sm-fig__who .sm-fig__whokey { grid-column: 1 / -1; }
 .sm-fig__who .sm-fig__whokey { margin-top: 28px; margin-bottom: 8px; }
+
+/* Won't fix: small label above the heading, like the other sections */
+.sm-wont__head { display: flex; flex-direction: column; gap: 16px; }
+.sm-price__h2 + .wf2-price__amount { margin-top: 12px; }

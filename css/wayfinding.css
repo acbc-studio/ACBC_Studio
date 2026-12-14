@@ -400,3 +400,9 @@
 
 /* Hero line art: larger, matching the Sensemaking hero's size (Dec 2026) */
 .wf2-hero .wf-hero__lines { width: 125%; max-width: none; opacity: .9; }
+
+/* Section headings added Dec 2026 (shared with Sensemaking) */
+.wf2-wont__head { display: flex; flex-direction: column; gap: 16px; }
+.wf2-price__h2 + .wf2-price__amount { margin-top: 12px; }
+.wf2-areas__intro { margin-bottom: clamp(32px, 4vw, 48px); }
+.wf-note__h2 { font-size: clamp(28px, 3vw, 36px); line-height: 1.2; }

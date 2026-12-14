@@ -1,26 +1,21 @@
 /* =============================================================
    ACBC Studio — essay pages (How I use AI)
-   One comfortable reading column on the site's tokens. Each part
-   of the essay sits in its own section, alternating backgrounds.
+   One comfortable reading column on the site's tokens. The title,
+   opening paragraph and contents share one section; each part of
+   the essay then sits in its own section, alternating backgrounds.
    ============================================================= */
 .essay { display: flex; flex-direction: column; gap: 20px; max-width: 720px; margin: 0 auto; }
-.essay-hero { padding-bottom: clamp(40px, 5vw, 64px); }
 .essay__title { font-size: clamp(44px, 6vw, 72px); line-height: 1.08; }
 .essay__body { line-height: 1.65; }
+.essay__lead { line-height: 1.45; }
+.essay__intro { margin-top: clamp(16px, 2vw, 28px); }
 .essay__h2 { font-size: clamp(28px, 3vw, 36px); line-height: 1.2; }
 .essay__body p + p { margin-top: 0; }
 
-/* Contents list under the opening paragraph */
+/* Contents list under the opening paragraph. Rows reuse the FAQ
+   accordion style (styles.css) so they look the same as the
+   offering pages' FAQ, but each row is a link to its part. */
 .essay-toc { margin-top: 20px; }
 .essay-toc__label { margin-bottom: 12px; }
-.essay-toc__list { padding: 0; margin: 0; list-style: none; border-top: 1px solid var(--urban-olive); }
-.essay-toc__list li { border-bottom: 1px solid var(--urban-olive); }
-.essay-toc__list a {
-  display: flex; justify-content: space-between; align-items: center; gap: 16px;
-  padding: 14px 0; color: inherit; text-decoration: none;
-  font-family: var(--font-display); font-size: clamp(20px, 2vw, 24px); line-height: 1.3;
-}
-.essay-toc__arrow { flex: none; width: 14px; height: 18px; transition: transform .2s ease; }
-.essay-toc__list a:hover .essay-toc__arrow,
-.essay-toc__list a:focus-visible .essay-toc__arrow { transform: translateY(3px); }
-@media (prefers-reduced-motion: reduce) { .essay-toc__arrow { transition: none; } }
+.essay-toc__list { padding: 0; margin: 0; list-style: none; }
+.essay-toc .faq__q { color: inherit; text-decoration: none; }

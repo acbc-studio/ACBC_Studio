@@ -86,8 +86,7 @@ A plain `section` gets the section size automatically. To make a band, add
 Bands in use: the About pull quote and P.S.
 
 Don't set a section's padding by hand. If something needs more or less room,
-change the token, so every page moves together. The How I use AI title is the one
-exception: it sits a little closer to the opening paragraph below it.
+change the token, so every page moves together.
 
 ## Changing styles
 

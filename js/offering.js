@@ -228,3 +228,58 @@
   });
   if (location.hash === '#join') openJoin(false);
 })();
+
+/* Sensemaking, How it works: the three "What happens" folds open and close together,
+   and each part inside them lines up across the cards, so the open cards match. */
+(function () {
+  var row = document.querySelector('.sm-months');
+  if (!row) return;
+  var folds = Array.prototype.slice.call(row.querySelectorAll('.wf2-area__fold'));
+  var wide = window.matchMedia('(min-width: 992px)');
+  function equalize() {
+    var cols = folds.map(function (f) { return Array.prototype.slice.call(f.querySelectorAll('.wf2-area__more > *')); });
+    cols.forEach(function (c) { c.forEach(function (el) { el.style.minHeight = ''; }); });
+    if (!wide.matches || !folds.every(function (f) { return f.open; })) return;
+    for (var i = 0; i < cols[0].length; i++) {
+      var h = 0;
+      cols.forEach(function (c) { if (c[i]) h = Math.max(h, c[i].getBoundingClientRect().height); });
+      cols.forEach(function (c) { if (c[i]) c[i].style.minHeight = h + 'px'; });
+    }
+  }
+  folds.forEach(function (f) {
+    f.addEventListener('toggle', function () {
+      if (wide.matches) folds.forEach(function (o) { if (o !== f && o.open !== f.open) o.open = f.open; });
+      equalize();
+    });
+  });
+  window.addEventListener('resize', equalize);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(equalize);
+})();
+
+/* Sensemaking figure: starts as a cropped preview; the button shows the whole example */
+(function () {
+  var card = document.querySelector('.sm-figcard');
+  if (!card) return;
+  var box = card.querySelector('.sm-figcard__scroll');
+  var btn = card.querySelector('.sm-figcard__toggle');
+  var label = btn.querySelector('.btn__label');
+  var still = window.matchMedia('(prefers-reduced-motion: reduce)');
+  card.classList.add('is-collapsible');
+  btn.addEventListener('click', function () {
+    var open = btn.getAttribute('aria-expanded') !== 'true';
+    btn.setAttribute('aria-expanded', String(open));
+    label.textContent = open ? 'Show less' : 'See the whole example';
+    if (still.matches) { card.classList.toggle('is-open', open); return; }
+    if (open) {
+      box.style.maxHeight = box.scrollHeight + 'px';
+      card.classList.add('is-open');
+      setTimeout(function () { if (card.classList.contains('is-open')) box.style.maxHeight = ''; }, 500);
+    } else {
+      box.style.maxHeight = box.scrollHeight + 'px';
+      card.classList.remove('is-open');
+      requestAnimationFrame(function () { requestAnimationFrame(function () { box.style.maxHeight = ''; }); });
+      var top = card.getBoundingClientRect().top;
+      if (top < 0) card.scrollIntoView({ block: 'start' });
+    }
+  });
+})();

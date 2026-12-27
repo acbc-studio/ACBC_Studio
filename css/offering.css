@@ -507,7 +507,9 @@
 .page-wayfinding .faq__q:hover .faq__icon,
 .page-wayfinding .faq__q:focus-visible .faq__icon,
 .page-unlearning .faq__q:hover .faq__icon,
-.page-unlearning .faq__q:focus-visible .faq__icon { background-color: var(--beige); }
+.page-unlearning .faq__q:focus-visible .faq__icon,
+.page-sensemaking .faq__q:hover .faq__icon,
+.page-sensemaking .faq__q:focus-visible .faq__icon { background-color: var(--beige); }
 
 /* hero: three outcomes */
 .op-checks { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; }
